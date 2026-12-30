@@ -1,0 +1,17 @@
+{
+  "name": "پنل بازی تخته نرد",
+  "short_name": "پنل بازی",
+  "description": "کم و زیاد کردن میم‌ها و گذاشتن رمز برای بازی تخته نرد.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14060a",
+  "theme_color": "#14060a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

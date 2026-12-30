@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-board="khatam">
+<head>
+<meta charset="utf-8">
+<title>تخته نرد</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="description" content="تخته نرد سه‌بعدی: با دوستت از راه دور، با کامپیوتر، یا دونفره روی یک گوشی.">
+<meta name="theme-color" content="#14060a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="تخته نرد">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>html,body{background:#14060a;height:100%;margin:0;overflow:hidden}#stage{width:100%;height:100%;display:block;position:fixed;inset:0}.boot{color:#fbf1da;place-content:center;justify-items:center;gap:18px;font-family:Tahoma,sans-serif;display:grid;position:fixed;inset:0}.boot h1{margin:0}</style>
+<script>
+// a phone that cannot read or fetch the game is told so, instead of waiting for ever; kept in very old JavaScript on purpose
+(function () {
+  function say(text) {
+    var b = document.querySelector('.boot');
+    if (!b || window.begun) return;
+    b.innerHTML = '<h1>تخته نرد</h1><p style="max-width:300px;margin:0;line-height:1.9;text-align:center">' + text + '</p><button style="font:inherit;padding:10px 26px;border:0;border-radius:10px;background:#f0dfb8;color:#2a0a10" onclick="location.reload()">دوباره</button>';
+  }
+  function old() {
+    say(window.Takhteh
+      ? 'برنامه «Android System WebView» این گوشی قدیمی است. آن را، یا مرورگر کروم را، به‌روز کن و دوباره بازی را باز کن.'
+      : 'مرورگر این گوشی برای بازی قدیمی است. مرورگر یا سیستم گوشی را به‌روز کن و دوباره امتحان کن.');
+  }
+  window.addEventListener('error', function (e) {
+    if (e.target && e.target.tagName === 'SCRIPT') say('بخشی از بازی از اینترنت نرسید.');
+    else if (e.error && e.error.name === 'SyntaxError') old();
+  }, true);
+  if (!('noModule' in document.createElement('script'))) window.addEventListener('load', old);
+})();
+</script>
+  <script type="module" crossorigin src="./assets/index-Dhfusntl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-EcgGgim6.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="تخته نرد">
+  <meta property="og:description" content="بیا تخته نرد بازی کنیم. لینک را باز کن و بازی شروع می‌شود؛ نصب نمی‌خواهد.">
+  <meta property="og:url" content="https://rezaali1396t-web.github.io/takhteh/">
+  <meta property="og:image" content="https://rezaali1396t-web.github.io/takhteh/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="ui">
+<div class="boot" role="status"><h1>تخته نرد</h1><div class="bar"><i></i></div></div>
+</div>
+<noscript>برای بازی، جاوااسکریپت مرورگر را روشن کن.</noscript>
+</body>
+</html>
